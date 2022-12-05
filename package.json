@@ -4,9 +4,9 @@
   "description": "React market place (personal project)",
   "main": "index.js",
   "scripts": {
-    "dev": "next",
-    "start": "next start",
-    "build": "next build"
+    "dev": "node init && next",
+    "start": "node init && next start",
+    "build": "node init && next build"
   },
   "keywords": [],
   "author": "",
